@@ -1,1 +1,9 @@
+<<<<<<< HEAD
 hi bthis is sushanth
+=======
+<<<<<<< HEAD
+this is made by sushanth
+=======
+hi bthis is sushanth
+>>>>>>> bb30421 (the file is made)
+>>>>>>> temp-branch
